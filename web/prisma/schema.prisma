@@ -1,0 +1,185 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+// -----------------------------
+// Enums
+// -----------------------------
+
+enum UserRole {
+  USER
+  ADMIN
+}
+
+enum ListingStatus {
+  ACTIVE
+  SOLD
+  ARCHIVED
+  DELETED
+}
+
+enum Condition {
+  NEW
+  LIKE_NEW
+  GOOD
+  FAIR
+  POOR
+}
+
+enum Category {
+  CLOTHING
+  ACCESSORIES
+  ELECTRONICS
+  FURNITURE
+  HOME
+  LUGGAGE
+  OTHER
+}
+
+enum OrderStatus {
+  PENDING_PAYMENT
+  PAID_ESCROW
+  IN_TRANSIT
+  DELIVERED
+  RELEASED
+  DISPUTED
+  REFUNDED
+  CANCELLED
+}
+
+enum DeliveryMethod {
+  PICKUP
+  DELIVERY
+}
+
+// -----------------------------
+// Models
+// -----------------------------
+
+model User {
+  id           String      @id @default(cuid())
+  createdAt    DateTime    @default(now())
+  updatedAt    DateTime    @updatedAt
+  role         UserRole    @default(USER)
+  email        String      @unique
+  passwordHash String
+  name         String
+  phone        String?
+  avatarUrl    String?
+  locale       String      @default("fr")
+  isVerified   Boolean     @default(false)
+
+  listings     Listing[]   @relation("UserListings")
+  sentMessages Message[]   @relation("SentMessages")
+  threadsAsBuyer  ChatThread[] @relation("BuyerThreads")
+  threadsAsSeller ChatThread[] @relation("SellerThreads")
+  ordersAsBuyer   Order[]      @relation("BuyerOrders")
+  ordersAsSeller  Order[]      @relation("SellerOrders")
+  sessions        Session[]
+}
+
+model Session {
+  id         String   @id @default(cuid())
+  createdAt  DateTime @default(now())
+  updatedAt  DateTime @updatedAt
+  userId     String
+  user       User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  tokenHash  String   @unique
+  expiresAt  DateTime
+}
+
+model Listing {
+  id          String         @id @default(cuid())
+  createdAt   DateTime       @default(now())
+  updatedAt   DateTime       @updatedAt
+  title       String
+  description String
+  price       Int            // XOF (CFA)
+  currency    String         @default("XOF")
+  isDonation  Boolean        @default(false)
+  condition   Condition      @default(GOOD)
+  category    Category       @default(OTHER)
+  status      ListingStatus  @default(ACTIVE)
+  lat         Float?
+  lng         Float?
+  address     String?
+  city        String?
+
+  sellerId    String
+  seller      User           @relation("UserListings", fields: [sellerId], references: [id], onDelete: Cascade)
+
+  images      ListingImage[]
+  orders      Order[]
+  thread      ChatThread[]
+
+  @@index([status, category])
+  @@index([lat, lng])
+}
+
+model ListingImage {
+  id        String   @id @default(cuid())
+  createdAt DateTime @default(now())
+  url       String
+  position  Int      @default(0)
+  listingId String
+  listing   Listing  @relation(fields: [listingId], references: [id], onDelete: Cascade)
+}
+
+model ChatThread {
+  id        String    @id @default(cuid())
+  createdAt DateTime  @default(now())
+  updatedAt DateTime  @updatedAt
+
+  listingId String?
+  listing   Listing?  @relation(fields: [listingId], references: [id], onDelete: SetNull)
+
+  buyerId   String
+  buyer     User      @relation("BuyerThreads", fields: [buyerId], references: [id], onDelete: Cascade)
+
+  sellerId  String
+  seller    User      @relation("SellerThreads", fields: [sellerId], references: [id], onDelete: Cascade)
+
+  messages  Message[]
+
+  @@unique([buyerId, sellerId, listingId])
+}
+
+model Message {
+  id        String    @id @default(cuid())
+  createdAt DateTime  @default(now())
+  content   String
+  threadId  String
+  thread    ChatThread @relation(fields: [threadId], references: [id], onDelete: Cascade)
+  senderId  String
+  sender    User      @relation("SentMessages", fields: [senderId], references: [id], onDelete: Cascade)
+  readAt    DateTime?
+}
+
+model Order {
+  id             String        @id @default(cuid())
+  createdAt      DateTime      @default(now())
+  updatedAt      DateTime      @updatedAt
+  listingId      String
+  listing        Listing       @relation(fields: [listingId], references: [id], onDelete: Restrict)
+  buyerId        String
+  buyer          User          @relation("BuyerOrders", fields: [buyerId], references: [id], onDelete: Cascade)
+  sellerId       String
+  seller         User          @relation("SellerOrders", fields: [sellerId], references: [id], onDelete: Cascade)
+  amount         Int
+  currency       String        @default("XOF")
+  status         OrderStatus   @default(PENDING_PAYMENT)
+  deliveryMethod DeliveryMethod @default(PICKUP)
+  pickupPoint    String?
+  carrier        String?
+  trackingNumber String?
+  releasedAt     DateTime?
+  disputeReason  String?
+}
