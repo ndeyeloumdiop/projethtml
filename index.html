@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SecondeVie - Plateforme de seconde main au Sénégal</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-brand">
+                <i class="fas fa-recycle"></i>
+                <span>SecondeVie</span>
+            </div>
+            <div class="nav-menu" id="navMenu">
+                <a href="#home" class="nav-link active">Accueil</a>
+                <a href="#categories" class="nav-link">Catégories</a>
+                <a href="#sell" class="nav-link">Vendre</a>
+                <a href="#donate" class="nav-link">Donner</a>
+                <a href="#about" class="nav-link">À propos</a>
+            </div>
+            <div class="nav-actions">
+                <div class="language-selector">
+                    <select id="languageSelect">
+                        <option value="fr">Français</option>
+                        <option value="wo">Wolof</option>
+                        <option value="en">English</option>
+                    </select>
+                </div>
+                <button class="btn btn-primary">Se connecter</button>
+                <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1 class="hero-title" data-translate="hero.title">Donnez une seconde vie à vos objets</h1>
+            <p class="hero-subtitle" data-translate="hero.subtitle">Vendez, achetez ou donnez vos objets d'occasion au Sénégal. Simple, sécurisé et local.</p>
+            <div class="hero-actions">
+                <button class="btn btn-primary btn-large">
+                    <i class="fas fa-plus"></i>
+                    <span data-translate="hero.sell">Vendre un objet</span>
+                </button>
+                <button class="btn btn-secondary btn-large">
+                    <i class="fas fa-search"></i>
+                    <span data-translate="hero.browse">Parcourir</span>
+                </button>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="hero-illustration">
+                <i class="fas fa-shopping-bag"></i>
+                <i class="fas fa-heart"></i>
+                <i class="fas fa-gift"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories" id="categories">
+        <div class="container">
+            <h2 class="section-title" data-translate="categories.title">Catégories populaires</h2>
+            <div class="categories-grid">
+                <div class="category-card">
+                    <i class="fas fa-tshirt"></i>
+                    <h3 data-translate="categories.clothing">Vêtements</h3>
+                    <p data-translate="categories.clothing.desc">Mode et accessoires</p>
+                </div>
+                <div class="category-card">
+                    <i class="fas fa-laptop"></i>
+                    <h3 data-translate="categories.electronics">Électronique</h3>
+                    <p data-translate="categories.electronics.desc">Téléphones, ordinateurs</p>
+                </div>
+                <div class="category-card">
+                    <i class="fas fa-home"></i>
+                    <h3 data-translate="categories.furniture">Meubles</h3>
+                    <p data-translate="categories.furniture.desc">Décoration et mobilier</p>
+                </div>
+                <div class="category-card">
+                    <i class="fas fa-utensils"></i>
+                    <h3 data-translate="categories.appliances">Électroménager</h3>
+                    <p data-translate="categories.appliances.desc">Appareils ménagers</p>
+                </div>
+                <div class="category-card">
+                    <i class="fas fa-suitcase"></i>
+                    <h3 data-translate="categories.luggage">Bagages</h3>
+                    <p data-translate="categories.luggage.desc">Valises et sacs</p>
+                </div>
+                <div class="category-card">
+                    <i class="fas fa-gift"></i>
+                    <h3 data-translate="categories.donations">Dons</h3>
+                    <p data-translate="categories.donations.desc">Objets gratuits</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title" data-translate="features.title">Pourquoi choisir SecondeVie ?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <i class="fas fa-mobile-alt"></i>
+                    <h3 data-translate="features.mobile.title">Application mobile</h3>
+                    <p data-translate="features.mobile.desc">Interface simple et intuitive, pensée pour le contexte local</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <h3 data-translate="features.location.title">Géolocalisation</h3>
+                    <p data-translate="features.location.desc">Trouvez facilement les acheteurs et vendeurs proches</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-truck"></i>
+                    <h3 data-translate="features.delivery.title">Livraison locale</h3>
+                    <p data-translate="features.delivery.desc">Partenariat avec Jumia, Yobante Express et autres</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3 data-translate="features.security.title">Transactions sécurisées</h3>
+                    <p data-translate="features.security.desc">Système de confiance et validation des objets</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How it works -->
+    <section class="how-it-works">
+        <div class="container">
+            <h2 class="section-title" data-translate="howitworks.title">Comment ça marche ?</h2>
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3 data-translate="howitworks.step1.title">Publiez votre objet</h3>
+                    <p data-translate="howitworks.step1.desc">Prenez une photo et décrivez votre objet</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3 data-translate="howitworks.step2.title">Choisissez le mode</h3>
+                    <p data-translate="howitworks.step2.desc">Vendez à prix réduit ou donnez gratuitement</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3 data-translate="howitworks.step3.title">Trouvez un acheteur</h3>
+                    <p data-translate="howitworks.step3.desc">Connectez-vous avec des acheteurs locaux</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <h3 data-translate="howitworks.step4.title">Livrez ou récupérez</h3>
+                    <p data-translate="howitworks.step4.desc">Utilisez nos partenaires de livraison</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <h2 data-translate="cta.title">Prêt à donner une seconde vie à vos objets ?</h2>
+            <p data-translate="cta.subtitle">Rejoignez la communauté SecondeVie dès aujourd'hui</p>
+            <button class="btn btn-primary btn-large">
+                <i class="fas fa-rocket"></i>
+                <span data-translate="cta.start">Commencer maintenant</span>
+            </button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>SecondeVie</h3>
+                    <p data-translate="footer.description">La plateforme de seconde main 100% sénégalaise</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4 data-translate="footer.links.title">Liens utiles</h4>
+                    <ul>
+                        <li><a href="#" data-translate="footer.links.about">À propos</a></li>
+                        <li><a href="#" data-translate="footer.links.help">Aide</a></li>
+                        <li><a href="#" data-translate="footer.links.contact">Contact</a></li>
+                        <li><a href="#" data-translate="footer.links.privacy">Confidentialité</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 data-translate="footer.categories.title">Catégories</h4>
+                    <ul>
+                        <li><a href="#" data-translate="footer.categories.clothing">Vêtements</a></li>
+                        <li><a href="#" data-translate="footer.categories.electronics">Électronique</a></li>
+                        <li><a href="#" data-translate="footer.categories.furniture">Meubles</a></li>
+                        <li><a href="#" data-translate="footer.categories.donations">Dons</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 data-translate="footer.contact.title">Contact</h4>
+                    <p><i class="fas fa-envelope"></i> contact@secondevie.sn</p>
+                    <p><i class="fas fa-phone"></i> +221 33 XXX XX XX</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Dakar, Sénégal</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 SecondeVie. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
