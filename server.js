@@ -51,6 +51,7 @@ app.use('/api/categories', require('./routes/categories'));
 app.use('/api/transactions', require('./routes/transactions'));
 app.use('/api/delivery', require('./routes/delivery'));
 app.use('/api/notifications', require('./routes/notifications'));
+app.use('/api/videdressing', require('./routes/videdressing'));
 
 // Health check endpoint
 app.get('/api/health', (req, res) => {
