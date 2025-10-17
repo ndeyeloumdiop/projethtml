@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SecondeVie - Plateforme de seconde main au Sénégal</title>
+    <title>VideDressing - Vente de vêtements de seconde main</title>
     <link rel="stylesheet" href="styles.css">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -13,8 +13,8 @@
     <header class="header">
         <nav class="navbar">
             <div class="nav-brand">
-                <i class="fas fa-recycle"></i>
-                <span>SecondeVie</span>
+                <i class="fas fa-tshirt"></i>
+                <span>VideDressing</span>
             </div>
             <div class="nav-menu" id="navMenu">
                 <a href="#home" class="nav-link active">Accueil</a>
@@ -42,24 +42,24 @@
     <!-- Hero Section -->
     <section class="hero" id="home">
         <div class="hero-content">
-            <h1 class="hero-title" data-translate="hero.title">Donnez une seconde vie à vos objets</h1>
-            <p class="hero-subtitle" data-translate="hero.subtitle">Vendez, achetez ou donnez vos objets d'occasion au Sénégal. Simple, sécurisé et local.</p>
+            <h1 class="hero-title" data-translate="hero.title">Mode de seconde main à prix doux</h1>
+            <p class="hero-subtitle" data-translate="hero.subtitle">Vendez et achetez des vêtements, chaussures et accessoires de marques. Simple, authentifié et tendance.</p>
             <div class="hero-actions">
                 <button class="btn btn-primary btn-large">
                     <i class="fas fa-plus"></i>
-                    <span data-translate="hero.sell">Vendre un objet</span>
+                    <span data-translate="hero.sell">Vendre mes vêtements</span>
                 </button>
                 <button class="btn btn-secondary btn-large">
                     <i class="fas fa-search"></i>
-                    <span data-translate="hero.browse">Parcourir</span>
+                    <span data-translate="hero.browse">Découvrir la mode</span>
                 </button>
             </div>
         </div>
         <div class="hero-image">
             <div class="hero-illustration">
-                <i class="fas fa-shopping-bag"></i>
-                <i class="fas fa-heart"></i>
-                <i class="fas fa-gift"></i>
+                <i class="fas fa-tshirt"></i>
+                <i class="fas fa-high-heel"></i>
+                <i class="fas fa-gem"></i>
             </div>
         </div>
     </section>
@@ -67,38 +67,217 @@
     <!-- Categories Section -->
     <section class="categories" id="categories">
         <div class="container">
-            <h2 class="section-title" data-translate="categories.title">Catégories populaires</h2>
+            <h2 class="section-title" data-translate="categories.title">Nos catégories mode</h2>
             <div class="categories-grid">
                 <div class="category-card">
                     <i class="fas fa-tshirt"></i>
-                    <h3 data-translate="categories.clothing">Vêtements</h3>
-                    <p data-translate="categories.clothing.desc">Mode et accessoires</p>
+                    <h3 data-translate="categories.clothing">Vêtements femme</h3>
+                    <p data-translate="categories.clothing.desc">Robes, tops, pantalons</p>
                 </div>
                 <div class="category-card">
-                    <i class="fas fa-laptop"></i>
-                    <h3 data-translate="categories.electronics">Électronique</h3>
-                    <p data-translate="categories.electronics.desc">Téléphones, ordinateurs</p>
+                    <i class="fas fa-user-tie"></i>
+                    <h3 data-translate="categories.menswear">Vêtements homme</h3>
+                    <p data-translate="categories.menswear.desc">Chemises, costumes, jeans</p>
                 </div>
                 <div class="category-card">
-                    <i class="fas fa-home"></i>
-                    <h3 data-translate="categories.furniture">Meubles</h3>
-                    <p data-translate="categories.furniture.desc">Décoration et mobilier</p>
+                    <i class="fas fa-high-heel"></i>
+                    <h3 data-translate="categories.shoes">Chaussures</h3>
+                    <p data-translate="categories.shoes.desc">Escarpins, baskets, bottes</p>
                 </div>
                 <div class="category-card">
-                    <i class="fas fa-utensils"></i>
-                    <h3 data-translate="categories.appliances">Électroménager</h3>
-                    <p data-translate="categories.appliances.desc">Appareils ménagers</p>
+                    <i class="fas fa-handbag"></i>
+                    <h3 data-translate="categories.bags">Sacs à main</h3>
+                    <p data-translate="categories.bags.desc">Sacs, pochettes, maroquinerie</p>
                 </div>
                 <div class="category-card">
-                    <i class="fas fa-suitcase"></i>
-                    <h3 data-translate="categories.luggage">Bagages</h3>
-                    <p data-translate="categories.luggage.desc">Valises et sacs</p>
+                    <i class="fas fa-gem"></i>
+                    <h3 data-translate="categories.accessories">Accessoires</h3>
+                    <p data-translate="categories.accessories.desc">Bijoux, montres, écharpes</p>
                 </div>
                 <div class="category-card">
-                    <i class="fas fa-gift"></i>
-                    <h3 data-translate="categories.donations">Dons</h3>
-                    <p data-translate="categories.donations.desc">Objets gratuits</p>
+                    <i class="fas fa-star"></i>
+                    <h3 data-translate="categories.luxury">Luxe</h3>
+                    <p data-translate="categories.luxury.desc">Marques de prestige</p>
                 </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fashion Items Section -->
+    <section class="fashion-items" id="items">
+        <div class="container">
+            <h2 class="section-title">Articles tendance</h2>
+            
+            <!-- Filters -->
+            <div class="filters-container">
+                <div class="filters">
+                    <select class="filter-select">
+                        <option value="">Toutes les catégories</option>
+                        <option value="femme">Femme</option>
+                        <option value="homme">Homme</option>
+                        <option value="chaussures">Chaussures</option>
+                        <option value="sacs">Sacs</option>
+                        <option value="accessoires">Accessoires</option>
+                    </select>
+                    
+                    <select class="filter-select">
+                        <option value="">Toutes les tailles</option>
+                        <option value="xs">XS</option>
+                        <option value="s">S</option>
+                        <option value="m">M</option>
+                        <option value="l">L</option>
+                        <option value="xl">XL</option>
+                    </select>
+                    
+                    <select class="filter-select">
+                        <option value="">Toutes les marques</option>
+                        <option value="zara">Zara</option>
+                        <option value="hm">H&M</option>
+                        <option value="chanel">Chanel</option>
+                        <option value="lv">Louis Vuitton</option>
+                        <option value="gucci">Gucci</option>
+                    </select>
+                    
+                    <select class="filter-select">
+                        <option value="">Prix</option>
+                        <option value="0-25">0€ - 25€</option>
+                        <option value="25-50">25€ - 50€</option>
+                        <option value="50-100">50€ - 100€</option>
+                        <option value="100+">100€+</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Items Grid -->
+            <div class="items-grid">
+                <div class="item-card">
+                    <div class="item-image">
+                        <img src="https://via.placeholder.com/300x400/f8bbd9/ffffff?text=Robe+Zara" alt="Robe Zara">
+                        <div class="item-favorite">
+                            <i class="far fa-heart"></i>
+                        </div>
+                    </div>
+                    <div class="item-info">
+                        <h4>Robe d'été Zara</h4>
+                        <p class="item-brand">Zara</p>
+                        <p class="item-size">Taille M</p>
+                        <p class="item-condition">Très bon état</p>
+                        <div class="item-price">
+                            <span class="current-price">35€</span>
+                            <span class="original-price">59€</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="item-card">
+                    <div class="item-image">
+                        <img src="https://via.placeholder.com/300x400/e91e63/ffffff?text=Sac+Chanel" alt="Sac Chanel">
+                        <div class="item-favorite">
+                            <i class="far fa-heart"></i>
+                        </div>
+                        <div class="luxury-badge">
+                            <i class="fas fa-certificate"></i>
+                            Authentifié
+                        </div>
+                    </div>
+                    <div class="item-info">
+                        <h4>Sac Chanel Classic</h4>
+                        <p class="item-brand">Chanel</p>
+                        <p class="item-size">Taille unique</p>
+                        <p class="item-condition">Excellent état</p>
+                        <div class="item-price">
+                            <span class="current-price">1,250€</span>
+                            <span class="original-price">2,800€</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="item-card">
+                    <div class="item-image">
+                        <img src="https://via.placeholder.com/300x400/c2185b/ffffff?text=Baskets+Nike" alt="Baskets Nike">
+                        <div class="item-favorite">
+                            <i class="far fa-heart"></i>
+                        </div>
+                    </div>
+                    <div class="item-info">
+                        <h4>Baskets Nike Air Max</h4>
+                        <p class="item-brand">Nike</p>
+                        <p class="item-size">Pointure 38</p>
+                        <p class="item-condition">Bon état</p>
+                        <div class="item-price">
+                            <span class="current-price">45€</span>
+                            <span class="original-price">120€</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="item-card">
+                    <div class="item-image">
+                        <img src="https://via.placeholder.com/300x400/ad1457/ffffff?text=Veste+H%26M" alt="Veste H&M">
+                        <div class="item-favorite">
+                            <i class="far fa-heart"></i>
+                        </div>
+                    </div>
+                    <div class="item-info">
+                        <h4>Veste blazer H&M</h4>
+                        <p class="item-brand">H&M</p>
+                        <p class="item-size">Taille S</p>
+                        <p class="item-condition">Comme neuf</p>
+                        <div class="item-price">
+                            <span class="current-price">25€</span>
+                            <span class="original-price">49€</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="item-card">
+                    <div class="item-image">
+                        <img src="https://via.placeholder.com/300x400/880e4f/ffffff?text=Montre+Rolex" alt="Montre Rolex">
+                        <div class="item-favorite">
+                            <i class="far fa-heart"></i>
+                        </div>
+                        <div class="luxury-badge">
+                            <i class="fas fa-certificate"></i>
+                            Authentifié
+                        </div>
+                    </div>
+                    <div class="item-info">
+                        <h4>Montre Rolex Datejust</h4>
+                        <p class="item-brand">Rolex</p>
+                        <p class="item-size">Taille unique</p>
+                        <p class="item-condition">Excellent état</p>
+                        <div class="item-price">
+                            <span class="current-price">3,500€</span>
+                            <span class="original-price">8,200€</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="item-card">
+                    <div class="item-image">
+                        <img src="https://via.placeholder.com/300x400/f48fb1/ffffff?text=Jean+Levi%27s" alt="Jean Levi's">
+                        <div class="item-favorite">
+                            <i class="far fa-heart"></i>
+                        </div>
+                    </div>
+                    <div class="item-info">
+                        <h4>Jean Levi's 501</h4>
+                        <p class="item-brand">Levi's</p>
+                        <p class="item-size">Taille 32</p>
+                        <p class="item-condition">Très bon état</p>
+                        <div class="item-price">
+                            <span class="current-price">40€</span>
+                            <span class="original-price">89€</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="load-more">
+                <button class="btn btn-secondary btn-large">
+                    <i class="fas fa-plus"></i>
+                    Voir plus d'articles
+                </button>
             </div>
         </div>
     </section>
@@ -106,27 +285,27 @@
     <!-- Features Section -->
     <section class="features">
         <div class="container">
-            <h2 class="section-title" data-translate="features.title">Pourquoi choisir SecondeVie ?</h2>
+            <h2 class="section-title" data-translate="features.title">Pourquoi choisir VideDressing ?</h2>
             <div class="features-grid">
                 <div class="feature-card">
-                    <i class="fas fa-mobile-alt"></i>
-                    <h3 data-translate="features.mobile.title">Application mobile</h3>
-                    <p data-translate="features.mobile.desc">Interface simple et intuitive, pensée pour le contexte local</p>
+                    <i class="fas fa-certificate"></i>
+                    <h3 data-translate="features.authentic.title">Articles authentifiés</h3>
+                    <p data-translate="features.authentic.desc">Vérification de l'authenticité pour les marques de luxe</p>
                 </div>
                 <div class="feature-card">
-                    <i class="fas fa-map-marker-alt"></i>
-                    <h3 data-translate="features.location.title">Géolocalisation</h3>
-                    <p data-translate="features.location.desc">Trouvez facilement les acheteurs et vendeurs proches</p>
+                    <i class="fas fa-tags"></i>
+                    <h3 data-translate="features.brands.title">Grandes marques</h3>
+                    <p data-translate="features.brands.desc">Zara, H&M, Chanel, Louis Vuitton et bien d'autres</p>
                 </div>
                 <div class="feature-card">
-                    <i class="fas fa-truck"></i>
-                    <h3 data-translate="features.delivery.title">Livraison locale</h3>
-                    <p data-translate="features.delivery.desc">Partenariat avec Jumia, Yobante Express et autres</p>
+                    <i class="fas fa-search-plus"></i>
+                    <h3 data-translate="features.filters.title">Filtres avancés</h3>
+                    <p data-translate="features.filters.desc">Recherche par taille, couleur, marque et prix</p>
                 </div>
                 <div class="feature-card">
-                    <i class="fas fa-shield-alt"></i>
-                    <h3 data-translate="features.security.title">Transactions sécurisées</h3>
-                    <p data-translate="features.security.desc">Système de confiance et validation des objets</p>
+                    <i class="fas fa-heart"></i>
+                    <h3 data-translate="features.favorites.title">Liste de souhaits</h3>
+                    <p data-translate="features.favorites.desc">Sauvegardez vos articles préférés et soyez alerté</p>
                 </div>
             </div>
         </div>
@@ -139,23 +318,23 @@
             <div class="steps">
                 <div class="step">
                     <div class="step-number">1</div>
-                    <h3 data-translate="howitworks.step1.title">Publiez votre objet</h3>
-                    <p data-translate="howitworks.step1.desc">Prenez une photo et décrivez votre objet</p>
+                    <h3 data-translate="howitworks.step1.title">Photographiez vos vêtements</h3>
+                    <p data-translate="howitworks.step1.desc">Prenez de belles photos sous tous les angles</p>
                 </div>
                 <div class="step">
                     <div class="step-number">2</div>
-                    <h3 data-translate="howitworks.step2.title">Choisissez le mode</h3>
-                    <p data-translate="howitworks.step2.desc">Vendez à prix réduit ou donnez gratuitement</p>
+                    <h3 data-translate="howitworks.step2.title">Renseignez les détails</h3>
+                    <p data-translate="howitworks.step2.desc">Marque, taille, état et prix de vente</p>
                 </div>
                 <div class="step">
                     <div class="step-number">3</div>
-                    <h3 data-translate="howitworks.step3.title">Trouvez un acheteur</h3>
-                    <p data-translate="howitworks.step3.desc">Connectez-vous avec des acheteurs locaux</p>
+                    <h3 data-translate="howitworks.step3.title">Publiez votre annonce</h3>
+                    <p data-translate="howitworks.step3.desc">Votre article est visible par des milliers d'acheteurs</p>
                 </div>
                 <div class="step">
                     <div class="step-number">4</div>
-                    <h3 data-translate="howitworks.step4.title">Livrez ou récupérez</h3>
-                    <p data-translate="howitworks.step4.desc">Utilisez nos partenaires de livraison</p>
+                    <h3 data-translate="howitworks.step4.title">Vendez et expédiez</h3>
+                    <p data-translate="howitworks.step4.desc">Transaction sécurisée et livraison rapide</p>
                 </div>
             </div>
         </div>
@@ -164,8 +343,8 @@
     <!-- CTA Section -->
     <section class="cta">
         <div class="container">
-            <h2 data-translate="cta.title">Prêt à donner une seconde vie à vos objets ?</h2>
-            <p data-translate="cta.subtitle">Rejoignez la communauté SecondeVie dès aujourd'hui</p>
+            <h2 data-translate="cta.title">Prêt à vendre votre dressing ?</h2>
+            <p data-translate="cta.subtitle">Rejoignez la communauté VideDressing dès aujourd'hui</p>
             <button class="btn btn-primary btn-large">
                 <i class="fas fa-rocket"></i>
                 <span data-translate="cta.start">Commencer maintenant</span>
@@ -178,8 +357,8 @@
         <div class="container">
             <div class="footer-content">
                 <div class="footer-section">
-                    <h3>SecondeVie</h3>
-                    <p data-translate="footer.description">La plateforme de seconde main 100% sénégalaise</p>
+                    <h3>VideDressing</h3>
+                    <p data-translate="footer.description">La plateforme mode de seconde main de référence</p>
                     <div class="social-links">
                         <a href="#"><i class="fab fa-facebook"></i></a>
                         <a href="#"><i class="fab fa-instagram"></i></a>
@@ -206,13 +385,13 @@
                 </div>
                 <div class="footer-section">
                     <h4 data-translate="footer.contact.title">Contact</h4>
-                    <p><i class="fas fa-envelope"></i> contact@secondevie.sn</p>
-                    <p><i class="fas fa-phone"></i> +221 33 XXX XX XX</p>
-                    <p><i class="fas fa-map-marker-alt"></i> Dakar, Sénégal</p>
+                    <p><i class="fas fa-envelope"></i> contact@videdressing.com</p>
+                    <p><i class="fas fa-phone"></i> +33 1 XX XX XX XX</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Paris, France</p>
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2024 SecondeVie. Tous droits réservés.</p>
+                <p>&copy; 2024 VideDressing. Tous droits réservés.</p>
             </div>
         </div>
     </footer>
