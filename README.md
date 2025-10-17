@@ -1,20 +1,21 @@
-# SecondeVie - Plateforme de seconde main au Sénégal
+# VideDressing - Plateforme mode de seconde main
 
-![SecondeVie Logo](https://via.placeholder.com/200x80/48bb78/ffffff?text=SecondeVie)
+![VideDressing Logo](https://via.placeholder.com/200x80/e91e63/ffffff?text=VideDressing)
 
-## 🌍 À propos
+## 👗 À propos
 
-SecondeVie est une plateforme 100% sénégalaise dédiée aux produits de seconde main. Elle permet aux utilisateurs de vendre, acheter ou donner leurs objets inutilisés, favorisant ainsi l'économie circulaire et la réduction des déchets au Sénégal.
+VideDressing est une plateforme dédiée à la mode de seconde main. Elle permet aux utilisateurs de vendre et acheter des vêtements, chaussures et accessoires de marques à prix réduits, favorisant ainsi la mode durable et l'économie circulaire.
 
 ### ✨ Fonctionnalités principales
 
-- **🛍️ Vente et achat** : Vendez vos objets à prix réduit ou achetez des articles d'occasion
-- **🎁 Dons** : Donnez vos objets gratuitement à ceux qui en ont besoin
-- **🌍 Géolocalisation** : Trouvez facilement les acheteurs et vendeurs proches
-- **🚚 Livraison** : Intégration avec des partenaires locaux (Jumia, Yobante Express)
-- **🌐 Multilingue** : Interface disponible en français, wolof et anglais
-- **📱 Mobile-first** : Application optimisée pour les appareils mobiles
-- **🔒 Sécurisé** : Système de confiance et validation des objets
+- **👗 Mode spécialisée** : Focus exclusif sur les vêtements, chaussures et accessoires
+- **🏷️ Grandes marques** : Zara, H&M, Chanel, Louis Vuitton, Gucci et bien d'autres
+- **🔍 Filtres avancés** : Recherche par taille, couleur, marque, prix et état
+- **✅ Authentification** : Vérification de l'authenticité pour les articles de luxe
+- **💝 Liste de souhaits** : Sauvegardez vos articles préférés
+- **📱 Interface moderne** : Design épuré et intuitif inspiré des meilleures plateformes mode
+- **🚚 Livraison sécurisée** : Expédition rapide et suivi des colis
+- **🔒 Transactions sécurisées** : Paiement et échanges protégés
 
 ## 🚀 Démarrage rapide
 
@@ -28,8 +29,8 @@ SecondeVie est une plateforme 100% sénégalaise dédiée aux produits de second
 
 1. **Cloner le repository**
    ```bash
-   git clone https://github.com/votre-username/secondevie.git
-   cd secondevie
+   git clone https://github.com/votre-username/videdressing.git
+   cd videdressing
    ```
 
 2. **Installer les dépendances**
@@ -44,7 +45,7 @@ SecondeVie est une plateforme 100% sénégalaise dédiée aux produits de second
    
    Modifiez le fichier `.env` avec vos configurations :
    ```env
-   MONGODB_URI=mongodb://localhost:27017/secondevie
+   MONGODB_URI=mongodb://localhost:27017/videdressing
    JWT_SECRET=votre-clé-secrète-jwt
    CLOUDINARY_CLOUD_NAME=votre-cloudinary-cloud-name
    CLOUDINARY_API_KEY=votre-cloudinary-api-key

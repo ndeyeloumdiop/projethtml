@@ -1,4 +1,5 @@
 const express = require('express');
+const { body, validationResult } = require('express-validator');
 const auth = require('../middleware/auth');
 
 const router = express.Router();

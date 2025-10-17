@@ -47,7 +47,7 @@ body {
 }
 
 .nav-brand i {
-    color: #48bb78;
+    color: #e91e63;
     margin-right: 0.5rem;
     font-size: 1.8rem;
 }
@@ -66,7 +66,7 @@ body {
 
 .nav-link:hover,
 .nav-link.active {
-    color: #48bb78;
+    color: #e91e63;
 }
 
 .nav-actions {
@@ -97,12 +97,12 @@ body {
 }
 
 .btn-primary {
-    background: #48bb78;
+    background: #e91e63;
     color: white;
 }
 
 .btn-primary:hover {
-    background: #38a169;
+    background: #c2185b;
     transform: translateY(-2px);
 }
 
@@ -132,7 +132,7 @@ body {
 
 /* Hero Section */
 .hero {
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background: linear-gradient(135deg, #f8bbd9 0%, #e91e63 50%, #ad1457 100%);
     color: white;
     padding: 8rem 2rem 4rem;
     display: flex;
@@ -234,7 +234,7 @@ body {
 
 .category-card i {
     font-size: 3rem;
-    color: #48bb78;
+    color: #e91e63;
     margin-bottom: 1rem;
 }
 
@@ -277,7 +277,7 @@ body {
 
 .feature-card i {
     font-size: 2.5rem;
-    color: #667eea;
+    color: #e91e63;
     margin-bottom: 1rem;
 }
 
@@ -314,7 +314,7 @@ body {
 .step-number {
     width: 60px;
     height: 60px;
-    background: #48bb78;
+    background: #e91e63;
     color: white;
     border-radius: 50%;
     display: flex;
@@ -340,7 +340,7 @@ body {
 /* CTA Section */
 .cta {
     padding: 5rem 0;
-    background: linear-gradient(135deg, #48bb78 0%, #38a169 100%);
+    background: linear-gradient(135deg, #e91e63 0%, #c2185b 100%);
     color: white;
     text-align: center;
 }
@@ -392,7 +392,7 @@ body {
 }
 
 .footer-section ul li a:hover {
-    color: #48bb78;
+    color: #e91e63;
 }
 
 .social-links {
@@ -415,7 +415,7 @@ body {
 }
 
 .social-links a:hover {
-    background: #48bb78;
+    background: #e91e63;
     color: white;
 }
 
@@ -539,7 +539,7 @@ html {
     width: 20px;
     height: 20px;
     border: 3px solid #f3f3f3;
-    border-top: 3px solid #48bb78;
+    border-top: 3px solid #e91e63;
     border-radius: 50%;
     animation: spin 1s linear infinite;
 }
@@ -547,6 +547,198 @@ html {
 @keyframes spin {
     0% { transform: rotate(0deg); }
     100% { transform: rotate(360deg); }
+}
+
+/* Fashion Items Section */
+.fashion-items {
+    padding: 5rem 0;
+    background: #f7fafc;
+}
+
+.filters-container {
+    margin-bottom: 3rem;
+}
+
+.filters {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+
+.filter-select {
+    padding: 0.75rem 1rem;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    background: white;
+    font-size: 0.9rem;
+    color: #4a5568;
+    cursor: pointer;
+    transition: border-color 0.3s ease;
+    min-width: 150px;
+}
+
+.filter-select:focus {
+    outline: none;
+    border-color: #e91e63;
+    box-shadow: 0 0 0 3px rgba(233, 30, 99, 0.1);
+}
+
+.items-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    margin-bottom: 3rem;
+}
+
+.item-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.item-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.item-image {
+    position: relative;
+    width: 100%;
+    height: 300px;
+    overflow: hidden;
+}
+
+.item-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.item-card:hover .item-image img {
+    transform: scale(1.05);
+}
+
+.item-favorite {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    width: 40px;
+    height: 40px;
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.item-favorite:hover {
+    background: white;
+    color: #e91e63;
+}
+
+.luxury-badge {
+    position: absolute;
+    bottom: 1rem;
+    left: 1rem;
+    background: linear-gradient(135deg, #ffd700, #ffb300);
+    color: #333;
+    padding: 0.3rem 0.7rem;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 0.3rem;
+}
+
+.item-info {
+    padding: 1.5rem;
+}
+
+.item-info h4 {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #2d3748;
+    margin-bottom: 0.5rem;
+    line-height: 1.3;
+}
+
+.item-brand {
+    color: #e91e63;
+    font-weight: 500;
+    font-size: 0.9rem;
+    margin-bottom: 0.3rem;
+}
+
+.item-size,
+.item-condition {
+    color: #718096;
+    font-size: 0.85rem;
+    margin-bottom: 0.3rem;
+}
+
+.item-price {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-top: 1rem;
+}
+
+.current-price {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #2d3748;
+}
+
+.original-price {
+    font-size: 0.9rem;
+    color: #a0aec0;
+    text-decoration: line-through;
+}
+
+.load-more {
+    text-align: center;
+}
+
+/* Responsive adjustments for fashion items */
+@media (max-width: 768px) {
+    .filters {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    
+    .filter-select {
+        min-width: auto;
+        width: 100%;
+    }
+    
+    .items-grid {
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 1.5rem;
+    }
+    
+    .item-image {
+        height: 250px;
+    }
+}
+
+@media (max-width: 480px) {
+    .items-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .item-card {
+        max-width: 350px;
+        margin: 0 auto;
+    }
 }
 
 /* Utility classes */
